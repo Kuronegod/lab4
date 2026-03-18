@@ -1,0 +1,7 @@
+{
+    "text_file": "Steve_Jobs.txt",
+    "target_language": "en",
+    "module": "mod_deep",
+    "output": "screen",
+    "max_sentences": 2
+}
